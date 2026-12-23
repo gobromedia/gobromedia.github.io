@@ -1,0 +1,1391 @@
+/* ==========================================================================
+   GOBRO MEDIA - PREMIUM DESIGN SYSTEM
+   ========================================================================== */
+
+:root {
+  /* Color System */
+  --bg-deep: #f8f6f2;
+  --bg-dark-3: #ffffff;
+
+  --gold: #c9a84c;
+  --gold-light: #dbb95c;
+  --gold-dim: #b89630;
+  /* Text-safe gold for labels and links on the cream surfaces (#faf8f5 5.70:1, #f0ede8 5.17:1) */
+  --gold-ink: #7a5f17;
+  /* Label colour on gold fills (#c9a84c 7.62:1); white on gold is only 2.29:1 */
+  --on-gold: #1a1a1a;
+  
+  --neon-pink: #ec4899;
+  --sunset-rose: #f43f5e;
+  --cyan: #06b6d4;
+  
+  --white: #1a1a1a;
+  --text-muted: #555555;
+  --text-dim: #777777;
+  
+  /* Gradients */
+  --gold-gradient: linear-gradient(135deg, var(--gold), var(--gold-light));
+
+  /* Glassmorphism & Shadow Depth */
+  --glass-border: rgba(201, 168, 76, 0.15);
+  --shadow-premium: 0 20px 40px rgba(0, 0, 0, 0.05), 0 0 20px rgba(201, 168, 76, 0.04);
+  --shadow-glow-gold: 0 8px 25px rgba(201, 168, 76, 0.2), 0 0 15px rgba(201, 168, 76, 0.08);
+}
+
+/* ==========================================================================
+   SHARED PREMIUM CARD BASE
+   ========================================================================== */
+.testimonial-card {
+  border-radius: 22px;
+  will-change: transform, box-shadow;
+}
+
+/* ==========================================================================
+   GLOBAL RESET & SCROLL BAR
+   ========================================================================== */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 81.25%;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: var(--gold) #e8e4de;
+  scroll-snap-type: y proximity;
+}
+
+body {
+  background-color: var(--bg-deep);
+  color: var(--white);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+  position: relative;
+  line-height: 1.6;
+  cursor: auto;
+  font-weight: 400;
+}
+
+/* Screen Reader Only Utility */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Skip Link for Keyboard Users */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 16px;
+  background: var(--ink);
+  color: var(--d1);
+  padding: 12px 24px;
+  z-index: 10001;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 0 0 4px 4px;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* Focus-visible Styles for Keyboard Navigation */
+:focus-visible {
+  outline: 2px solid var(--gold-light);
+  outline-offset: 2px;
+}
+
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* Base hidden attribute */
+[hidden] {
+  display: none !important;
+}
+
+/* Required asterisk */
+
+/* Custom Webkit Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #e8e4de;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--gold-dim);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold);
+}
+
+/* Custom Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+/* ==========================================================================
+   HEADER & FLOATING NAVBAR
+   ========================================================================== */
+
+/* Active Navigation Link */
+
+/* Nav CTA Button Enhancement */
+
+/* Mobile Nav Menu Overlay */
+
+/* ==========================================================================
+   HERO SECTION
+   ========================================================================== */
+
+/* Hero Background Slider */
+
+/* Legibility overlay for text safety */
+
+/* Trust Badges */
+
+.btn {
+  font-family: inherit;
+  padding: 15px 34px;
+  min-height: 48px;
+  border-radius: 10px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: var(--gold-gradient);
+  color: var(--on-gold);
+  border: none;
+  box-shadow: none;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: none;
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--white);
+  border: 1px solid rgba(26, 26, 26, 0.3);
+}
+
+.btn-outline:hover {
+  border-color: var(--gold);
+  color: var(--gold-ink);
+  box-shadow: none;
+}
+
+/* Scroll Indicator */
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Ticker Brands */
+
+/* ==========================================================================
+   SECTIONS SETUP
+   ========================================================================== */
+
+/* Eyebrow label: plain text with a short gold rule, so it never reads as a button */
+
+/* Larger heading for the Core Services section */
+
+/* Reveal Scroll Utility */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s cubic-bezier(0.165, 0.84, 0.44, 1), transform 0.8s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-1 { transition-delay: 0.15s; }
+.reveal-delay-2 { transition-delay: 0.3s; }
+.reveal-delay-3 { transition-delay: 0.45s; }
+
+/* ==========================================================================
+   ABOUT SECTION
+   ========================================================================== */
+
+/* ==========================================================================
+   SERVICES SECTION
+   ========================================================================== */
+
+/* Luxury light gradient overlay behind text, on top of background image */
+
+/* Service cards now use inline gold flat-vector illustrations (.service-illustration) */
+
+/* Reveal background image slightly on hover while keeping text high contrast */
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* ==========================================================================
+   PROCESS SECTION
+   ========================================================================== */
+
+/* Winding SVG "journey" connector (replaces the old flat ::before line) */
+
+/* Process Sparkle & Dot floating accents — scatter SVG overlay */
+
+.proc-spark,
+.proc-dot {
+  animation: procFloat var(--float-dur, 3.5s) ease-in-out infinite;
+  animation-delay: var(--float-delay, 0s);
+  will-change: transform;
+}
+
+/* Big faint serif watermark number that peeks ABOVE and behind each circle */
+
+/* Keep the circle white; lift + soft gold glow on hover, scale the illustration */
+
+/* Small step number (kept alongside the big watermark) */
+
+/* ==========================================================================
+   PORTFOLIO SECTION
+   ========================================================================== */
+
+/* Portfolio cover artwork (code-authored SVG illustrations) */
+
+/* Overlay Content Animation */
+
+/* Portfolio Icon — Pulsing Glow */
+
+/* Touch devices have no hover: keep labels visible over the artwork */
+
+/* ==========================================================================
+   INSIGHTS / BLOG SECTION
+   ========================================================================== */
+
+/* Blog Hub modal: fluid columns instead of the fixed 3-up homepage grid */
+
+/* Cover image at the top of the blog reader modal */
+
+/* ==========================================================================
+   TESTIMONIALS SECTION
+   ========================================================================== */
+#testimonials {
+  background: #ffffff;
+}
+
+.testimonials-carousel {
+  position: relative;
+  overflow: hidden;
+  margin: 0 -20px;
+  padding: 8px 20px 16px;
+}
+
+.testimonials-track {
+  display: flex;
+  gap: 30px;
+  transition: transform 0.8s cubic-bezier(0.65, 0, 0.35, 1);
+  will-change: transform;
+}
+
+.testimonial-card {
+  background: #ffffff;
+  border: none;
+  padding: 40px 36px;
+  border-radius: 20px;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+  flex: 0 0 calc((100% - 60px) / 3);
+  min-width: 0;
+}
+
+.testimonial-card:hover {
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.11);
+  transform: translateY(-4px);
+}
+
+.quote-icon {
+  font-family: var(--font-display);
+  font-size: 5rem;
+  line-height: 0.8;
+  color: rgba(201, 168, 76, 0.12);
+  margin-bottom: 20px;
+  display: block;
+}
+
+.testimonial-text {
+  font-size: 1.05rem;
+  color: rgba(26, 26, 26, 0.7);
+  line-height: 1.8;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.author-avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  overflow: hidden;
+  border: 2px solid var(--gold);
+  background: var(--gold-gradient);
+}
+
+.author-avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.author-name {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--white);
+}
+
+.author-role {
+  font-size: 0.9rem;
+  color: var(--gold-ink);
+  letter-spacing: 0.05em;
+  font-weight: 500;
+}
+
+.stars {
+  color: var(--gold-ink);
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+}
+
+/* ==========================================================================
+   PRICING SECTION — Premium SaaS/Agency Style
+   ========================================================================== */
+
+/* "Most Popular" badge — floating pill top-center */
+
+/* Price block */
+
+/* Indicative USD equivalent for international clients */
+
+/* Feature list with icon circles */
+
+/* Enabled checkmark */
+
+/* CTA Buttons */
+
+/* ==========================================================================
+   IDENTITY SECTION (REPLACED FAQ)
+   ========================================================================== */
+
+/* ==========================================================================
+   CONTACT SECTION & LEAD FORM
+   ========================================================================== */
+
+/* Form Styles */
+
+::placeholder {
+  color: rgba(26, 26, 26, 0.3);
+  font-weight: 400;
+}
+
+/* ==========================================================================
+   INTERNATIONAL PHONE INPUT (intl-tel-input) — themed to match form fields
+   ========================================================================== */
+
+/* keep the flag aligned with the input on focus (no vertical nudge) */
+
+.iti__selected-country { border-radius: 4px 0 0 4px; }
+.iti__selected-country:hover,
+.iti__selected-country:focus {
+  background-color: rgba(201, 168, 76, 0.10);
+}
+.iti__selected-dial-code { color: #6b5c34; }
+.iti__dropdown-content {
+  border: 1px solid rgba(201, 168, 76, 0.35);
+  border-radius: 8px;
+  box-shadow: 0 14px 34px rgba(120, 95, 30, 0.16);
+  font-family: var(--font-body);
+  color: #1a1a1a;
+}
+.iti__search-input {
+  font-family: var(--font-body);
+  border: none;
+  border-bottom: 1px solid rgba(201, 168, 76, 0.25);
+}
+.iti__search-input:focus {
+  outline: none;
+  border-bottom-color: var(--gold);
+}
+.iti__country.iti__highlight,
+.iti__country:hover {
+  background-color: rgba(201, 168, 76, 0.14);
+}
+.iti__dial-code { color: #8a7a4a; }
+/* inline phone validation message */
+
+/* Form Submit Button */
+
+/* Form Status Messages */
+
+/* ==========================================================================
+   FOOTER SECTION
+   ========================================================================== */
+
+/* ==========================================================================
+   IMMERSIVE POPUP MODALS
+   ========================================================================== */
+.modal-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.9);
+  z-index: 10000;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  overflow-y: auto;
+  padding: 40px 20px;
+}
+
+.modal-overlay.open {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.modal-box {
+  background: #ffffff;
+  border: 1px solid var(--glass-border);
+  border-radius: 6px;
+  max-width: 780px;
+  width: 100%;
+  padding: 50px 56px;
+  position: relative;
+  margin: auto;
+  box-shadow: var(--shadow-premium);
+  animation: modalReveal 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+@keyframes modalReveal {
+  from { opacity: 0; transform: translateY(30px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.modal-close {
+  position: absolute;
+  top: 20px;
+  right: 24px;
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 1.6rem;
+  cursor: pointer;
+  line-height: 1;
+  transition: color 0.2s;
+  outline: none;
+}
+
+.modal-close:hover {
+  color: var(--gold-ink);
+}
+
+.modal-tag {
+  display: inline-block;
+  font-size: 0.85rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-ink);
+  margin-bottom: 14px;
+  font-weight: 600;
+}
+
+.modal-title {
+  font-family: var(--font-display);
+  font-size: 2.4rem;
+  font-weight: 300;
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+
+.modal-title em {
+  color: var(--gold-ink);
+  font-style: italic;
+  font-weight: 500;
+}
+
+.modal-meta {
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  display: inline-block;
+  margin-bottom: 32px;
+  padding: 5px 12px;
+  border: 1px solid rgba(201, 168, 76, 0.08);
+  border-radius: 2px;
+}
+
+.modal-divider {
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(to right, var(--gold), transparent);
+  margin-bottom: 32px;
+}
+
+.modal-section {
+  margin-bottom: 36px;
+  text-align: left;
+}
+
+.modal-section h3 {
+  font-family: var(--font-display);
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: var(--gold-ink);
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(201, 168, 76, 0.1);
+}
+
+.modal-section p {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  line-height: 1.9;
+  font-weight: 400;
+  margin-bottom: 14px;
+}
+
+.modal-section ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 8px;
+  padding-left: 24px;
+}
+
+.modal-section ul li {
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  position: relative;
+}
+
+.modal-section ul li::before {
+  content: '\25C6';
+  font-size: 0.45rem;
+  color: var(--gold-ink);
+  position: absolute;
+  left: -18px;
+  top: 0.5em;
+}
+
+/* ==========================================================================
+   PARTNERSHIP MODAL (Immersive Dynamic Overlay)
+   ========================================================================== */
+.pm-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.94);
+  z-index: 10000;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  overflow-y: auto;
+  padding: 0;
+}
+
+.pm-overlay.open {
+  display: block;
+}
+
+.pm-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 80px 40px;
+}
+
+.pm-close-btn {
+  position: fixed;
+  top: 24px;
+  right: 28px;
+  background: rgba(201, 168, 76, 0.08);
+  border: 1px solid rgba(201, 168, 76, 0.25);
+  color: var(--gold-ink);
+  font-size: 1.2rem;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+  z-index: 10005;
+  outline: none;
+}
+
+.pm-close-btn:hover {
+  background: var(--gold);
+  color: #ffffff;
+  box-shadow: none;
+}
+
+.pm-hero {
+  text-align: center;
+  padding: 40px 20px 50px;
+  position: relative;
+}
+
+.pm-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 60% 50% at 50% 50%, rgba(201, 168, 76, 0.06) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.pm-tag {
+  display: inline-block;
+  font-size: 0.85rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-ink);
+  margin-bottom: 18px;
+  position: relative;
+  font-weight: 600;
+}
+
+.pm-hero h2 {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 6vw, 4.6rem);
+  font-weight: 700;
+  line-height: 1.1;
+  position: relative;
+  margin-bottom: 16px;
+  text-shadow: 0 2px 12px rgba(201, 168, 76, 0.22);
+}
+
+.pm-hero h2 em {
+  color: var(--gold-ink);
+  font-style: italic;
+  font-weight: 500;
+}
+
+.pm-hero p {
+  font-family: var(--font-display);
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.8;
+  max-width: 580px;
+  margin: 0 auto;
+  font-weight: 400;
+  position: relative;
+}
+
+.pm-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2px;
+  border: 1px solid rgba(201, 168, 76, 0.1);
+  margin-bottom: 60px;
+  background: rgba(201, 168, 76, 0.08);
+}
+
+.pm-stat {
+  background: #ffffff;
+  padding: 28px 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.pm-stat-num {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 400;
+  color: var(--gold-ink);
+  line-height: 1;
+  margin-bottom: 7px;
+}
+
+.pm-stat-label {
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.pm-section {
+  margin-bottom: 60px;
+}
+
+.pm-section-label {
+  font-size: 0.85rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-ink);
+  display: block;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.pm-section h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 14px;
+  text-shadow: 0 2px 10px rgba(201, 168, 76, 0.18);
+}
+
+.pm-section h2 em {
+  color: var(--gold-ink);
+  font-style: italic;
+  font-weight: 500;
+}
+
+.pm-divider {
+  width: 50px;
+  height: 1px;
+  background: linear-gradient(to right, var(--gold), transparent);
+  margin-bottom: 24px;
+  box-shadow: none;
+}
+
+.pm-desc {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  line-height: 1.85;
+  font-weight: 300;
+  max-width: 800px;
+  margin-bottom: 14px;
+}
+
+.pm-types {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2px;
+  border: 1px solid rgba(201, 168, 76, 0.1);
+  margin-top: 30px;
+  background: rgba(201, 168, 76, 0.08);
+}
+
+.pm-type {
+  background: #ffffff;
+  padding: 36px 28px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+.pm-type::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--gold-gradient);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+
+.pm-type:hover {
+  background: #ffffff;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.06);
+}
+
+.pm-type:hover::before {
+  transform: scaleX(1);
+}
+
+.pm-type-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 16px;
+  border: 2px solid rgba(201, 168, 76, 0.3);
+  background: #f3e9cf;
+}
+
+.pm-type-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pm-type-name {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 10px;
+  transition: color 0.3s;
+}
+
+.pm-type:hover .pm-type-name {
+  color: var(--gold-ink);
+}
+
+.pm-type-desc {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  font-weight: 400;
+}
+
+.pm-type-tag {
+  display: inline-block;
+  margin-top: 14px;
+  font-size: 0.56rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold-ink);
+  border: 1px solid rgba(201, 168, 76, 0.22);
+  padding: 4px 10px;
+  border-radius: 2px;
+  font-weight: 600;
+}
+
+.pm-benefits {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.pm-benefit {
+  background: #ffffff;
+  border: 1px solid var(--glass-border);
+  border-radius: 4px;
+  padding: 28px 26px;
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  transition: border-color 0.3s;
+}
+
+.pm-benefit:hover {
+  border-color: rgba(201, 168, 76, 0.25);
+}
+
+.pm-benefit-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 2px solid rgba(201, 168, 76, 0.3);
+  background: #f3e9cf;
+  transition: all 0.3s;
+}
+
+.pm-benefit-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pm-benefit:hover .pm-benefit-icon {
+  border-color: var(--gold-light);
+  box-shadow: none;
+  transform: scale(1.05);
+}
+
+.pm-benefit-title {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 7px;
+}
+
+.pm-benefit-desc {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  font-weight: 400;
+}
+
+.pm-faq-a {
+  font-family: var(--font-display);
+}
+
+/* ==========================================================================
+   PERFORMANCE - Skeleton Loading & Blur-up Images
+   ========================================================================== */
+.skeleton {
+  background: linear-gradient(90deg, 
+    rgba(201, 168, 76, 0.04) 25%, 
+    rgba(201, 168, 76, 0.08) 50%, 
+    rgba(201, 168, 76, 0.04) 75%
+  );
+  background-size: 200% 100%;
+  animation: skeletonShimmer 1.5s ease-in-out infinite;
+  border-radius: 4px;
+}
+
+@keyframes skeletonShimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+img[loading="lazy"] {
+  transition: opacity 0.6s ease;
+}
+
+img[loading="lazy"].loaded {
+  opacity: 1;
+}
+
+/* ==========================================================================
+   SCROLL TO TOP STICKY BUTTON
+   ========================================================================== */
+.scroll-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: var(--paper);
+  color: var(--t1);
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  z-index: 998;
+  transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+  box-shadow: none;
+  outline: none;
+}
+
+.scroll-to-top:hover {
+  transform: translateY(-4px);
+  box-shadow: none;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN MEDIA QUERIES
+   ========================================================================== */
+@media (hover: none) {
+  .cursor, .cursor-ring {
+    display: none !important;
+  }
+  body {
+    cursor: auto !important;
+  }
+}
+
+/* Respect user motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .scroll-progress {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  .testimonials-track .testimonial-card {
+    flex: 0 0 calc((100% - 30px) / 2);
+  }
+  
+  
+  
+  
+  
+  .pm-types {
+    grid-template-columns: 1fr 1fr;
+  }
+  .pm-benefits {
+    grid-template-columns: 1fr;
+  }
+  .pm-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 680px) {
+  /* Hero Section */
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  .modal-box {
+    padding: 40px 24px;
+  }
+  .pm-page {
+    padding: 60px 20px;
+  }
+  .pm-types {
+    grid-template-columns: 1fr;
+  }
+  .pm-close-btn {
+    top: 15px;
+    right: 15px;
+    width: 38px;
+    height: 38px;
+    font-size: 1rem;
+  }
+  
+
+  /* Touch-friendly tap targets */
+  
+
+  .testimonial-card:active {
+    transform: scale(0.98);
+    transition: transform 0.1s ease;
+  }
+
+  
+
+  .testimonials-track .testimonial-card {
+    flex: 0 0 calc(100% - 40px);
+  }
+  
+
+  /* About Section Content */
+  
+  
+  
+  
+
+  /* Services */
+  
+  
+  
+  
+
+  /* Brands Ticker */
+  
+  
+
+  /* Scroll Indicator */
+  
+  
+
+  /* Contact Form */
+  
+  
+
+  /* Testimonials */
+  .testimonial-card {
+    padding: 36px 24px;
+  }
+  .testimonial-text {
+    font-size: 1rem;
+  }
+  .author-avatar {
+    width: 72px;
+    height: 72px;
+  }
+
+  /* Identity Cards */
+  
+  
+  
+
+  /* Pricing */
+  
+  
+  
+
+  /* Footer */
+  
+  
+  
+  
+  
+  
+
+  /* Sections */
+  
+  
+}
+
+/* ==========================================================================
+   PRINT STYLES
+   ========================================================================== */
+@media print {
+  .modal-overlay,
+.pm-overlay,
+.scroll-to-top,
+.cursor,
+.cursor-ring {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+    color: #000;
+    font-size: 12pt;
+    cursor: auto;
+  }
+  
+  
+  h1,
+h2,
+h3 {
+    color: #000;
+    -webkit-text-fill-color: #000;
+  }
+  a {
+    color: #000;
+    text-decoration: underline;
+  }
+  .btn, .btn-primary, .btn-outline {
+    border: 1px solid #000;
+    color: #000;
+    background: none;
+    box-shadow: none;
+  }
+  .page-break { page-break-before: always; }
+}
+
+/* ==========================================================================
+   ABOUT PAGE SPECIFIC
+   ========================================================================== */
+
+/* About page statistics strip (styled cards; overview: .stat/.stat-num/.stat-label) */
+
+/* Premium CTA Section */
+
+.btn-lg {
+  padding: 17px 40px;
+  font-size: 1.2rem;
+}
+
+@keyframes pulseUrgency {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+
+/* ==========================================================================
+   GUARANTEES / WHY TRUST US SECTION
+   ========================================================================== */
+
+/* ==========================================================================
+   FOUNDER SECTION
+   ========================================================================== */
+
+/* ==========================================================================
+   ACCESSIBILITY — RESPECT REDUCED MOTION
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-snap-type: none;
+  }
+  #cursor, #cursorRing, .cursor, .cursorRing {
+    display: none !important;
+  }
+}
+
+/* ==========================================================================
+   HOMEPAGE FAQ SECTION (kept separate from Insights/CTA via distinct bg)
+   ========================================================================== */
+
+/* ==========================================================================
+   MICRO-ANIMATIONS  (scroll-triggered where possible; minimal infinite loops)
+   ========================================================================== */
+
+/* Numeric counters — tabular numerals to avoid width jitter while counting */
+.count { font-variant-numeric: tabular-nums; }
+
+/* (3) Section title gold underline draw-in on scroll */
+
+/* Centered headings (About page values/team): keep the underline centered */
+
+/* (4) Process journey path: draw the gold line in on scroll, then flow the dashes */
+
+@media (prefers-reduced-motion: reduce) {
+  
+  
+  
+  .proc-spark, .proc-dot { animation: none; opacity: 0.6; }
+}
+
+/* (6) Footer logo glow on hover */
+
+/* (7) Blog / portfolio image zoom on hover */
+
+/* (8) Partnership FAQ smooth slide (replaces display toggle) */
+.pm-faq-a {
+  display: block;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  padding-bottom: 0 !important;
+  transition: max-height 0.35s ease, opacity 0.35s ease, padding-bottom 0.35s ease;
+}
+.pm-faq.open .pm-faq-a {
+  max-height: 400px;
+  opacity: 1;
+  padding-bottom: 16px !important;
+}
+
+/* (9) CTA band one-time gold shimmer sweep */
+
+/* (10) Form input focus glow (enhanced) */
+
+/* (12) Gold em shimmer — limited to hero + CTA headline em (subtle, 3 iterations) */
+
+/* (13) Scroll progress bar */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0;
+  background: linear-gradient(90deg, var(--gold), #ffffff);
+  z-index: 10010;
+  transition: width 0.1s linear;
+}
+
+/* Subtle primary-button pulse — only hero + CTA primaries (3 iterations) */
+
+/* ==========================================================================
+   ONE SECTION = ONE SCREEN (desktop)
+   A nav click lands each section right under the scrolled header (79px).
+   The section then fills the rest of the screen, and its heading plus the
+   first row of content fit inside it, so no empty band sits on top and no
+   card is cut off at the bottom.
+   ========================================================================== */
+@media (min-width: 1025px) {
+  :root { --header-scrolled-h: 79px; }
+
+  
+  /* #about is a two-column grid itself: keep the grid, centre its rows */
+  
+  
+
+  /* Heading stays stacked (eyebrow, title, description), with tighter
+     spacing on short screens so the first row of cards still fits */
+  
+  
+  
+
+  /* Cards scale with screen height so the first row fits */
+  
+  
+  
+  
+
+  
+  
+  
+
+  
+
+  
+  
+  
+  
+  
+  
+  
+  
+
+  
+  
+}
+
+/* Short desktop screens (laptops around 730px tall): pricing cards are the
+   tallest first row, so trim their rhythm a little more to keep them whole */
+
