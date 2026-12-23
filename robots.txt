@@ -1,7 +1,0 @@
-# robots.txt for GOBRO MEDIA
-# https://gobromedia.github.io/
-
-User-agent: *
-Allow: /
-
-Sitemap: https://gobromedia.github.io/sitemap.xml
