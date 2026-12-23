@@ -1,0 +1,546 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: /index.html#main-content
+  - banner [ref=e3]:
+    - navigation "Main navigation" [ref=e4]:
+      - link "GOBRO MEDIA Home" [ref=e5] [cursor=pointer]:
+        - /url: /index.html#home
+      - list [ref=e7]:
+        - listitem [ref=e8]:
+          - link "Home" [ref=e9] [cursor=pointer]:
+            - /url: /index.html#home
+        - listitem [ref=e10]:
+          - link "Services" [ref=e11] [cursor=pointer]:
+            - /url: /index.html#services
+        - listitem [ref=e12]:
+          - link "Work" [ref=e13] [cursor=pointer]:
+            - /url: /index.html#portfolio
+        - listitem [ref=e14]:
+          - link "About" [ref=e15] [cursor=pointer]:
+            - /url: /index.html#about
+        - listitem [ref=e16]:
+          - link "Pricing" [ref=e17] [cursor=pointer]:
+            - /url: /index.html#pricing
+        - listitem [ref=e18]:
+          - link "Insights" [ref=e19] [cursor=pointer]:
+            - /url: /index.html#insights
+        - listitem [ref=e20]:
+          - link "Open Blog Hub" [ref=e21] [cursor=pointer]:
+            - /url: /index.html#modal-bloghub
+            - text: Blog
+      - link "Free Growth Audit" [ref=e22] [cursor=pointer]:
+        - /url: /index.html#contact
+  - main [ref=e23]:
+    - region "Transform your brand into a digital powerhouse." [ref=e24]:
+      - generic [ref=e25]:
+        - img "Harish Goswami, founder of GOBRO MEDIA, seated in a black suit" [ref=e27]
+        - paragraph [ref=e28]: Harish Goswami — Founder & Lead Strategist
+      - generic [ref=e29]:
+        - heading "Transform your brand into a digital powerhouse." [level=1] [ref=e30]:
+          - generic [ref=e31]: Transform
+          - generic [ref=e32]: your brand into
+          - generic [ref=e33]:
+            - text: a
+            - emphasis [ref=e34]: digital
+          - emphasis [ref=e36]: powerhouse.
+        - generic [ref=e37]:
+          - paragraph [ref=e38]: ROI-focused digital campaigns, cinematic video production, and SEO strategies that generate real revenue, not just vanity metrics.
+          - generic [ref=e39]:
+            - link "Get Free Growth Audit" [ref=e40] [cursor=pointer]:
+              - /url: /index.html#contact
+              - text: Get Free Growth Audit
+              - generic [aria-hidden] [ref=e41]: →
+            - link "Explore Our Work" [ref=e42] [cursor=pointer]:
+              - /url: /index.html#portfolio
+              - text: Explore Our Work
+              - generic [aria-hidden] [ref=e43]: →
+      - list [ref=e44]:
+        - listitem [ref=e45]: Digital Growth Agency · New Delhi
+        - listitem [ref=e46]: 48-hour turnaround
+        - listitem [ref=e47]: 100% transparent reporting
+        - listitem [ref=e48]: ₹0 setup · month-to-month
+        - listitem [ref=e49]: Serving brands globally
+    - region "About GOBRO MEDIA" [ref=e50]:
+      - generic [ref=e51]:
+        - heading "About GOBRO MEDIA" [level=2] [ref=e52]
+        - paragraph [ref=e53]:
+          - text: GOBRO MEDIA is a founder-led digital studio for startups, creators and growing brands. We plan the strategy, run the campaigns and make the content —
+          - emphasis [ref=e54]: so your growth shows up in leads and revenue, not just likes.
+        - generic [ref=e55]:
+          - generic [ref=e56]:
+            - term [ref=e57]: Who we are
+            - definition [ref=e58]: A lean, founder-led team built for Indian startups, creators and growing local brands. Our specialists span performance marketing, video editing, technical SEO and brand design — agency-grade craft with startup speed.
+          - generic [ref=e59]:
+            - term [ref=e60]: What we believe
+            - definition [ref=e61]: Premium digital marketing should not be reserved for enterprise budgets. Every brand deserves cinematic content, clear data, and a team that treats its growth as personal.
+          - generic [ref=e62]:
+            - term [ref=e63]: What’s different
+            - definition [ref=e64]: Absolute transparency, 48-hour turnarounds and direct WhatsApp or Slack access to the founder. No complex contracts — month-to-month, so the work has to speak for itself.
+          - generic [ref=e65]:
+            - term [ref=e66]: How we help
+            - definition [ref=e67]: Google and Meta ads, GA4 tracking, cinematic video edits, technical SEO and conversion-focused web design — all under one roof, reported on dashboards you can check yourself.
+    - region "Six ways we grow your brand" [ref=e68]:
+      - generic [ref=e69]:
+        - generic [ref=e70]:
+          - heading [level=2] [ref=e71]:
+            - text: Six ways we
+            - emphasis [ref=e72]: grow
+            - text: your brand
+          - paragraph [ref=e73]: Comprehensive digital solutions designed to grow your brand and maximise your online presence. Pick one, or combine them into a single plan.
+        - list [ref=e74]:
+          - listitem [ref=e75]:
+            - heading "Digital Marketing" [level=3] [ref=e76]
+            - paragraph [ref=e77]: ROI-focused campaigns across search, social and display. Data-driven strategies to maximise your brand’s reach and conversions.
+            - button "Learn More about Digital Marketing" [ref=e78] [cursor=pointer]:
+              - text: Learn More
+              - generic [aria-hidden] [ref=e79]: →
+              - generic [ref=e80]: about Digital Marketing
+          - listitem [ref=e81]:
+            - heading "Content Creation" [level=3] [ref=e82]
+            - paragraph [ref=e83]: Engaging written and visual content that tells your brand story and connects with your audience.
+            - button "Learn More about Content Creation" [ref=e84] [cursor=pointer]:
+              - text: Learn More
+              - generic [aria-hidden] [ref=e85]: →
+              - generic [ref=e86]: about Content Creation
+          - listitem [ref=e87]:
+            - heading "Video Editing" [level=3] [ref=e88]
+            - paragraph [ref=e89]: Commercials, social reels, YouTube videos and corporate content, edited for retention.
+            - button "Learn More about Video Editing" [ref=e90] [cursor=pointer]:
+              - text: Learn More
+              - generic [aria-hidden] [ref=e91]: →
+              - generic [ref=e92]: about Video Editing
+          - listitem [ref=e93]:
+            - heading "Content Creator" [level=3] [ref=e94]
+            - paragraph [ref=e95]: Creators producing photos, graphics and multimedia for your digital presence.
+            - button "Learn More about Content Creator" [ref=e96] [cursor=pointer]:
+              - text: Learn More
+              - generic [aria-hidden] [ref=e97]: →
+              - generic [ref=e98]: about Content Creator
+          - listitem [ref=e99]:
+            - heading "Networking Solutions" [level=3] [ref=e100]
+            - paragraph [ref=e101]: Business networking strategies, professional connections and partnership development for sustainable growth.
+            - button "Learn More about Networking Solutions" [ref=e102] [cursor=pointer]:
+              - text: Learn More
+              - generic [aria-hidden] [ref=e103]: →
+              - generic [ref=e104]: about Networking Solutions
+          - listitem [ref=e105]:
+            - heading "Brand Strategy" [level=3] [ref=e106]
+            - paragraph [ref=e107]: Brand positioning, identity development and strategic roadmaps to lead your market.
+            - button "Learn More about Brand Strategy" [ref=e108] [cursor=pointer]:
+              - text: Learn More
+              - generic [aria-hidden] [ref=e109]: →
+              - generic [ref=e110]: about Brand Strategy
+    - region "Sample work" [ref=e111]:
+      - generic [ref=e112]:
+        - generic [ref=e113]:
+          - heading [level=2] [ref=e114]:
+            - text: Sample
+            - emphasis [ref=e115]: work
+          - paragraph [ref=e116]:
+            - text: We’re a new agency, so these are sample concepts made to show our craft and approach —
+            - strong [ref=e117]: not past client results.
+            - text: Imagine what we’d build for your brand.
+        - generic [ref=e118]:
+          - 'article "Sample project: Brand Growth Campaign, digital marketing. Open details" [ref=e119] [cursor=pointer]':
+            - img [ref=e121]:
+              - generic [ref=e125]: SPRING LAUNCH — OUT-OF-HOME + PAID SOCIAL
+              - generic [ref=e126]: LOOK
+              - generic [ref=e127]: TWICE.
+              - generic [ref=e128]: your brand,
+              - generic [ref=e129]: everywhere.
+              - generic [ref=e130]: SAMPLE CONCEPT
+            - generic [ref=e131]:
+              - heading "Brand Growth Campaign" [level=3] [ref=e132]
+              - paragraph [ref=e133]: Sample · Digital Marketing
+              - generic [aria-hidden] [ref=e134]: View sample →
+          - 'article "Sample project: Corporate Ads Reel, video production. Open details" [ref=e135] [cursor=pointer]':
+            - img [ref=e137]:
+              - generic [ref=e145]: REC
+              - generic [ref=e146]: 00:00:12:04
+              - generic [ref=e147]: Built for the moments that matter.
+              - generic [ref=e148]: SAMPLE COMMERCIAL · 30-SECOND CUT
+            - generic [ref=e151]:
+              - heading "Corporate Ads Reel" [level=3] [ref=e152]
+              - paragraph [ref=e153]: Sample · Video Production
+              - generic [aria-hidden] [ref=e154]: View sample →
+          - 'article "Sample project: Content Strategy, social media. Open details" [ref=e155] [cursor=pointer]':
+            - img [ref=e157]:
+              - generic [ref=e159]: "&"
+              - generic [ref=e165]:
+                - generic [ref=e167]: NEW
+                - generic [ref=e168]: DROP
+              - generic [ref=e169]: “
+              - generic [ref=e178]:
+                - generic [ref=e180]: Mon
+                - generic [ref=e181]: Wed
+                - generic [ref=e182]: Fri
+              - generic [ref=e186]: Tips
+              - generic [ref=e189]: Q&A
+            - generic [ref=e198]:
+              - heading "Content Strategy" [level=3] [ref=e199]
+              - paragraph [ref=e200]: Sample · Social Media
+              - generic [aria-hidden] [ref=e201]: View sample →
+          - 'article "Sample project: Blog and Copywriting, content creation. Open details" [ref=e202] [cursor=pointer]':
+            - img [ref=e204]:
+              - generic [ref=e206]:
+                - generic [ref=e209]: The case for
+                - generic [ref=e210]: saying less.
+                - generic [ref=e211]: SAMPLE ARTICLE · 6 MIN READ
+                - generic [ref=e230]: sharper
+                - generic [ref=e231]: cut
+            - generic [ref=e232]:
+              - heading "Blog & Copywriting" [level=3] [ref=e233]
+              - paragraph [ref=e234]: Sample · Content Creation
+              - generic [aria-hidden] [ref=e235]: View sample →
+          - 'article "Sample project: Partnership Program, networking. Open details" [ref=e236] [cursor=pointer]':
+            - img [ref=e238]:
+              - generic [ref=e243]: BRAND
+              - generic [ref=e244]: CREATOR
+              - generic [ref=e245]: ×
+              - generic [ref=e246]: PARTNERSHIP PROGRAM · SAMPLE STRUCTURE
+            - generic [ref=e247]:
+              - heading "Partnership Program" [level=3] [ref=e248]
+              - paragraph [ref=e249]: Sample · Networking
+              - generic [aria-hidden] [ref=e250]: View sample →
+    - region "From first call to compounding growth" [ref=e251]:
+      - generic [ref=e252]:
+        - generic [ref=e253]:
+          - heading [level=2] [ref=e254]:
+            - text: From first call to
+            - emphasis [ref=e255]: compounding growth
+          - paragraph [ref=e256]: A streamlined approach designed to deliver strong results, every single time.
+        - list [ref=e257]:
+          - listitem [ref=e258]:
+            - generic [aria-hidden] [ref=e259]: i
+            - heading "Discovery" [level=3] [ref=e260]
+            - paragraph [ref=e261]: We learn your business, goals, audience and competition to build a solid foundation.
+          - listitem [ref=e262]:
+            - generic [aria-hidden] [ref=e263]: ii
+            - heading "Strategy" [level=3] [ref=e264]
+            - paragraph [ref=e265]: We craft a custom digital strategy tailored to your brand and objectives.
+          - listitem [ref=e266]:
+            - generic [aria-hidden] [ref=e267]: iii
+            - heading "Execution" [level=3] [ref=e268]
+            - paragraph [ref=e269]: Our team executes with precision — on time, on brand and within budget.
+          - listitem [ref=e270]:
+            - generic [aria-hidden] [ref=e271]: iv
+            - heading "Growth" [level=3] [ref=e272]
+            - paragraph [ref=e273]: We track, analyse and optimise continuously for long-term growth and ROI.
+    - region "Commitments most agencies won’t put in writing." [ref=e274]:
+      - generic [ref=e275]:
+        - generic [ref=e276]:
+          - heading [level=2] [ref=e277]:
+            - text: Commitments most agencies won’t put
+            - emphasis [ref=e278]: in writing.
+          - paragraph [ref=e279]: We’re a new agency, but our standards aren’t. Every engagement is backed by these six.
+          - link "Start with a free audit" [ref=e280] [cursor=pointer]:
+            - /url: /index.html#contact
+            - text: Start with a free audit
+            - generic [aria-hidden] [ref=e281]: →
+        - list [ref=e282]:
+          - listitem [ref=e283]:
+            - heading "48-Hour Turnaround" [level=3] [ref=e284]
+            - paragraph [ref=e285]: First drafts and revisions within 48 hours, every single time. Whether it’s an ad creative, a blog draft or a campaign tweak, you always know where things stand.
+          - listitem [ref=e286]:
+            - heading "100% Transparent Reporting" [level=3] [ref=e287]
+            - paragraph [ref=e288]: Plain-English monthly reports with real numbers you can verify, a shareable live dashboard and a short monthly walkthrough call.
+          - listitem [ref=e289]:
+            - heading "No Long-Term Lock-In" [level=3] [ref=e290]
+            - paragraph [ref=e291]: Month-to-month retainers with zero lock-in. Pause, scale or stop anytime — we stay because the work earns it.
+          - listitem [ref=e292]:
+            - heading "Direct Founder Access" [level=3] [ref=e293]
+            - paragraph [ref=e294]: WhatsApp and Slack access straight to the founder. No account-manager shuffle — you’re a text away from the person running your account.
+          - listitem [ref=e295]:
+            - heading "First-Month Commitment" [level=3] [ref=e296]
+            - paragraph [ref=e297]: Not happy in your first 30 days? We rework the strategy or refund you in full — no questions asked.
+          - listitem [ref=e298]:
+            - heading "Real ROI Focus" [level=3] [ref=e299]
+            - paragraph [ref=e300]: We optimise for leads, sales and revenue, with monthly ROI reviews — not likes and followers that only look good in screenshots.
+    - region "Transparent packages" [ref=e301]:
+      - generic [ref=e302]:
+        - generic [ref=e303]:
+          - heading [level=2] [ref=e304]:
+            - text: Transparent
+            - emphasis [ref=e305]: packages
+          - paragraph [ref=e306]: Choose the plan that fits your business goals. Every plan is month-to-month, with no setup fee.
+        - generic [ref=e307]:
+          - article [ref=e308]:
+            - heading "Starter" [level=3] [ref=e309]
+            - paragraph [ref=e310]:
+              - generic [ref=e311]: ₹
+              - generic [ref=e312]: "0"
+              - generic [ref=e313]: /month
+            - paragraph [ref=e314]: ≈ $299 / month · billed in INR
+            - paragraph [ref=e315]: Perfect for small businesses just starting their digital journey.
+            - list [ref=e316]:
+              - listitem [ref=e317]: Social Media Management (2 platforms)
+              - listitem [ref=e318]: 8 Content Posts per Month
+              - listitem [ref=e319]: Basic Video Editing (2 videos)
+              - listitem [ref=e320]: Monthly Performance Report
+              - listitem [ref=e321]:
+                - generic [ref=e322]: "Not included:"
+                - text: Paid Ad Campaigns (Meta/Google)
+              - listitem [ref=e323]:
+                - generic [ref=e324]: "Not included:"
+                - text: Dedicated Account Manager
+            - link "Get Started" [ref=e325] [cursor=pointer]:
+              - /url: /index.html#contact
+          - article [ref=e326]:
+            - paragraph [ref=e327]: Most Popular
+            - heading "Growth" [level=3] [ref=e328]
+            - paragraph [ref=e329]:
+              - generic [ref=e330]: ₹
+              - generic [ref=e331]: "0"
+              - generic [ref=e332]: /month
+            - paragraph [ref=e333]: ≈ $599 / month · billed in INR
+            - paragraph [ref=e334]: For growing businesses that want to scale their digital presence fast.
+            - list [ref=e335]:
+              - listitem [ref=e336]: Social Media Management (4 platforms)
+              - listitem [ref=e337]: 20 Content Posts per Month
+              - listitem [ref=e338]: Professional Video Editing (6 videos)
+              - listitem [ref=e339]: Paid Ad Campaigns (Meta + Google)
+              - listitem [ref=e340]: On-Page SEO Optimization
+              - listitem [ref=e341]: Dedicated Account Manager
+            - link "Get Started" [ref=e342] [cursor=pointer]:
+              - /url: /index.html#contact
+          - article [ref=e343]:
+            - heading "Enterprise" [level=3] [ref=e344]
+            - paragraph [ref=e345]:
+              - generic [ref=e346]: Custom
+              - generic [ref=e347]: Contact us
+            - paragraph [ref=e348]: Scoped to your brand
+            - paragraph [ref=e349]: Complete digital domination for established brands and enterprises.
+            - list [ref=e350]:
+              - listitem [ref=e351]: Full-Suite Digital Marketing
+              - listitem [ref=e352]: Unlimited Content Creation
+              - listitem [ref=e353]: Premium Video Production & Reel VFX
+              - listitem [ref=e354]: Multi-Platform High-Budget Ads
+              - listitem [ref=e355]: B2B Partnership Networking
+              - listitem [ref=e356]: 24/7 Priority Support & Slack Loop
+            - link "Get Started" [ref=e357] [cursor=pointer]:
+              - /url: /index.html#contact
+        - paragraph [ref=e358]: Packages are priced in Indian Rupees (₹). USD figures are indicative for international brands — you’ll receive a clear, itemised quote in your own currency. No setup fees, no lock-in.
+    - region "Hi, I’m Harish Goswami." [ref=e359]:
+      - img "Portrait of Harish Goswami, founder of GOBRO MEDIA" [ref=e361]
+      - generic [ref=e362]:
+        - heading [level=2] [ref=e363]:
+          - text: Hi, I’m
+          - emphasis [ref=e364]: Harish Goswami.
+        - paragraph [ref=e365]: "I started GOBRO MEDIA in 2026 with one belief: small and new brands deserve the same cinematic quality and data-driven strategy that big agencies reserve for their largest clients."
+        - paragraph [ref=e366]: We’re a young agency, but we treat every project like it’s our only one. No bloated retainers, no vanity metrics, no confusing reports. Just sharp creative work, honest communication, and a relentless focus on growth you can actually measure.
+        - list [ref=e367]:
+          - listitem [ref=e368]: Hands-on, founder-led strategy on every project
+          - listitem [ref=e369]: Direct WhatsApp & Slack access — no account-manager roulette
+          - listitem [ref=e370]: 48-hour turnaround on drafts and revisions
+          - listitem [ref=e371]: Transparent pricing, month-to-month, zero lock-in
+        - paragraph [ref=e372]:
+          - generic [ref=e373]: Harish Goswami
+          - generic [ref=e374]: Founder & Lead Strategist
+        - link "Work With Me" [ref=e375] [cursor=pointer]:
+          - /url: /index.html#contact
+          - text: Work With Me
+          - generic [aria-hidden] [ref=e376]: →
+    - region "The growth journal" [ref=e377]:
+      - generic [ref=e378]:
+        - generic [ref=e379]:
+          - heading [level=2] [ref=e380]:
+            - text: The growth
+            - emphasis [ref=e381]: journal
+          - paragraph [ref=e382]: Digital marketing tips, growth strategies and industry insights, in simple language.
+          - link "All articles" [ref=e383] [cursor=pointer]:
+            - /url: /index.html#modal-bloghub
+            - text: All articles
+            - generic [aria-hidden] [ref=e384]: →
+        - generic [ref=e385]:
+          - article [ref=e386]:
+            - 'img "SEO vs Google Ads: Which One Should You Choose?" [ref=e388]'
+            - generic [ref=e389]:
+              - generic [ref=e390]: March 15, 2026 • Digital Growth
+              - 'heading "SEO vs Google Ads: Which One Should You Choose?" [level=3] [ref=e391]'
+              - paragraph [ref=e392]: Complete guide on when to invest in organic SEO vs paid Google Ads based on your business timeline, budget, and commercial goals.
+              - button "Read Full Article →" [ref=e393] [cursor=pointer]
+          - article [ref=e394]:
+            - img "How to Achieve 3x ROAS for E-commerce Brands" [ref=e396]
+            - generic [ref=e397]:
+              - generic [ref=e398]: March 12, 2026 • Performance Ads
+              - heading "How to Achieve 3x ROAS for E-commerce Brands" [level=3] [ref=e399]
+              - button "Read Full Article →" [ref=e400] [cursor=pointer]
+          - article [ref=e401]:
+            - img "Local SEO Checklist for Small Businesses" [ref=e403]
+            - generic [ref=e404]:
+              - generic [ref=e405]: March 10, 2026 • Local SEO
+              - heading "Local SEO Checklist for Small Businesses" [level=3] [ref=e406]
+              - button "Read Full Article →" [ref=e407] [cursor=pointer]
+    - region "Common questions" [ref=e408]:
+      - generic [ref=e409]:
+        - generic [ref=e410]:
+          - heading [level=2] [ref=e411]:
+            - text: Common
+            - emphasis [ref=e412]: questions
+          - paragraph [ref=e413]: Straight answers before you book a free strategy call.
+        - generic [ref=e414]:
+          - generic [ref=e415]:
+            - button "Do you lock me into a long-term contract?" [ref=e416] [cursor=pointer]
+            - generic:
+              - paragraph: Never. Every engagement is month-to-month with zero lock-in. We earn your business every single month through results — not through a binding contract.
+          - generic [ref=e418]:
+            - button "How fast will I see work happening?" [ref=e419] [cursor=pointer]
+            - generic:
+              - paragraph: First drafts and revisions within 48 hours, every single time. You’ll always know exactly where things stand — no black-hole agencies, no “we’ll get back to you next week” excuses.
+          - generic [ref=e421]:
+            - button "What kind of reporting will I get?" [ref=e422] [cursor=pointer]
+            - generic:
+              - paragraph: Plain-English monthly reports with real numbers you can verify yourself, plus a shareable live dashboard and a short monthly walkthrough call. No vanity metrics, no smoke-and-mirrors.
+          - generic [ref=e424]:
+            - button "Who will I actually be working with?" [ref=e425] [cursor=pointer]
+            - generic:
+              - paragraph: You get direct WhatsApp & Slack access to the founder. No call-centre roulette, no account-manager shuffle — you’re never more than a text away from the person running your account.
+          - generic [ref=e427]:
+            - button "What if I’m not happy in the first month?" [ref=e428] [cursor=pointer]
+            - generic:
+              - paragraph: Not happy in your first 30 days? We rework the strategy or refund you in full — no questions asked, no hard feelings.
+    - region "Ready to scale your brand?" [ref=e430]:
+      - generic [ref=e431]:
+        - heading [level=2] [ref=e432]:
+          - text: Ready to
+          - emphasis [ref=e433]: scale
+          - text: your brand?
+        - generic [ref=e434]:
+          - generic [ref=e435]:
+            - paragraph [ref=e436]: Book a free 20-minute strategy call — no pitch, just a clear growth plan for your business. Or skip the form and message us directly.
+            - generic [ref=e437]:
+              - generic [ref=e438]:
+                - term [ref=e439]: Email
+                - definition [ref=e440]:
+                  - link "gobromedia@outlook.com" [ref=e441] [cursor=pointer]:
+                    - /url: mailto:gobromedia@outlook.com
+              - generic [ref=e442]:
+                - term [ref=e443]: WhatsApp
+                - definition [ref=e444]:
+                  - link "Message us on WhatsApp" [ref=e445] [cursor=pointer]:
+                    - /url: https://api.whatsapp.com/send?phone=919990737306&text=Hi%20Gobro%20Media%2C%20I%27d%20like%20to%20talk%20about%20growing%20my%20brand.
+              - generic [ref=e446]:
+                - term [ref=e447]: Location
+                - definition [ref=e448]: New Delhi, India · serving globally
+              - generic [ref=e449]:
+                - term [ref=e450]: Response time
+                - definition [ref=e451]: Within 0 hours
+          - generic [ref=e453]:
+            - generic [ref=e454]:
+              - generic [ref=e455]:
+                - generic [ref=e456]: Your Name*
+                - textbox "Your Name" [required] [ref=e457]:
+                  - /placeholder: Rahul Goswami
+              - generic [ref=e458]:
+                - generic [ref=e459]: Your Email*
+                - textbox "Your Email" [required] [ref=e460]:
+                  - /placeholder: rahul@example.com
+            - generic [ref=e461]:
+              - generic [ref=e462]:
+                - generic [ref=e463]: Phone Number*
+                - generic [ref=e464]:
+                  - combobox "Selected country" [ref=e466]:
+                    - generic [ref=e467]: India +91
+                    - generic [ref=e471]: "+91"
+                  - textbox "Phone Number" [required] [ref=e472]:
+                    - /placeholder: 98765 43210
+              - generic [ref=e473]:
+                - generic [ref=e474]: Website URL (Optional)
+                - textbox "Website URL (Optional)" [ref=e475]:
+                  - /placeholder: https://mybrand.com
+            - generic [ref=e476]:
+              - generic [ref=e477]:
+                - generic [ref=e478]: Service Needed
+                - combobox "Service Needed" [ref=e479]:
+                  - option "Digital Marketing" [selected]
+                  - option "Content Creation"
+                  - option "Video Editing"
+                  - option "Creator Backing"
+                  - option "Networking Solutions"
+                  - option "Full Premium Package"
+              - generic [ref=e480]:
+                - generic [ref=e481]: Monthly Budget Bracket
+                - combobox "Monthly Budget Bracket" [ref=e482]:
+                  - option "₹15,000 - ₹25,000" [selected]
+                  - option "₹25,000 - ₹50,000"
+                  - option "₹50,000 - ₹1,00,000"
+                  - option "₹1,00,000+ (Enterprise)"
+            - generic [ref=e483]:
+              - generic [ref=e484]: Share Your Project Goals
+              - textbox "Share Your Project Goals" [ref=e485]:
+                - /placeholder: Tell us about your business, current marketing challenges, and how we can help you grow...
+            - button "Get Free Growth Audit" [ref=e486] [cursor=pointer]
+  - contentinfo [ref=e487]:
+    - generic [ref=e488]:
+      - generic [ref=e489]:
+        - paragraph [ref=e490]: A founder-led digital studio in New Delhi, turning ideas into digital experiences that drive real results.
+        - link "Start a project" [ref=e491] [cursor=pointer]:
+          - /url: /index.html#contact
+          - text: Start a project
+          - generic [aria-hidden] [ref=e492]: →
+        - generic "Social media links" [ref=e493]:
+          - link "LinkedIn" [ref=e494] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/gobro-media
+          - link "Facebook" [ref=e498] [cursor=pointer]:
+            - /url: https://www.facebook.com/profile.php?id=61581537060142
+          - link "Instagram" [ref=e502] [cursor=pointer]:
+            - /url: https://www.instagram.com/gobromedia_digitalmarketing/
+          - link "YouTube" [ref=e506] [cursor=pointer]:
+            - /url: https://www.youtube.com/@gobromedia
+          - link "X / Twitter" [ref=e510] [cursor=pointer]:
+            - /url: https://x.com/Gobro_Media
+      - navigation "Services" [ref=e514]:
+        - heading "Services" [level=3] [ref=e515]
+        - list [ref=e516]:
+          - listitem [ref=e517]:
+            - link "Digital Marketing" [ref=e518] [cursor=pointer]:
+              - /url: /index.html#services
+          - listitem [ref=e519]:
+            - link "Content Creation" [ref=e520] [cursor=pointer]:
+              - /url: /index.html#services
+          - listitem [ref=e521]:
+            - link "Video Editing" [ref=e522] [cursor=pointer]:
+              - /url: /index.html#services
+          - listitem [ref=e523]:
+            - link "Brand Strategy" [ref=e524] [cursor=pointer]:
+              - /url: /index.html#services
+      - navigation "Company" [ref=e525]:
+        - heading "Company" [level=3] [ref=e526]
+        - list [ref=e527]:
+          - listitem [ref=e528]:
+            - link "About Us" [ref=e529] [cursor=pointer]:
+              - /url: /index.html#about
+          - listitem [ref=e530]:
+            - link "Our Work" [ref=e531] [cursor=pointer]:
+              - /url: /index.html#portfolio
+          - listitem [ref=e532]:
+            - link "Blog Hub" [ref=e533] [cursor=pointer]:
+              - /url: /index.html#modal-bloghub
+          - listitem [ref=e534]:
+            - link "Pricing" [ref=e535] [cursor=pointer]:
+              - /url: /index.html#pricing
+          - listitem [ref=e536]:
+            - link "Insights Blog" [ref=e537] [cursor=pointer]:
+              - /url: /index.html#insights
+      - navigation "Legal" [ref=e538]:
+        - heading "Legal" [level=3] [ref=e539]
+        - list [ref=e540]:
+          - listitem [ref=e541]:
+            - link "Support Help" [ref=e542] [cursor=pointer]:
+              - /url: mailto:gobromedia@outlook.com
+          - listitem [ref=e543]:
+            - button "Privacy Policy" [ref=e544] [cursor=pointer]
+          - listitem [ref=e545]:
+            - button "Terms & Conditions" [ref=e546] [cursor=pointer]
+          - listitem [ref=e547]:
+            - button "Partnership Hub" [ref=e548] [cursor=pointer]
+    - paragraph [aria-hidden] [ref=e549]:
+      - text: GOBRO
+      - generic [ref=e550]: MEDIA
+    - generic [ref=e551]:
+      - generic [ref=e552]: © 2026 GOBRO MEDIA. All Rights Reserved.
+      - generic [ref=e553]:
+        - button "Privacy Policy" [ref=e554] [cursor=pointer]
+        - button "Terms & Conditions" [ref=e555] [cursor=pointer]
+        - button "Partnership" [ref=e556] [cursor=pointer]
+  - text: ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆ ◆
