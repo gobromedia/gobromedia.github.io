@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 380" width="400" height="380"><defs><clipPath id="r"><rect width="400" height="380" rx="18"/></clipPath></defs><g clip-path="url(#r)"><rect width="400" height="380" fill="#5a6b3a"/>
+<text x="32" y="48" fill="#f3efe4" style="font-family:Archivo,Helvetica,Arial,sans-serif;font-size:18px;font-weight:700">Growth funnel</text>
+<path d="M40 80h320l-40 70H80z" fill="#c8d6a0"/><path d="M82 160h236l-34 70H116z" fill="#e5ecc9"/><path d="M118 240h164l-30 70h-104z" fill="#f3efe4"/>
+<g style="font-family:Archivo,Helvetica,Arial,sans-serif;font-size:15px;font-weight:700" fill="#2f3a1d" text-anchor="middle"><text x="200" y="121">Awareness</text><text x="200" y="201">Consideration</text><text x="200" y="281">Conversion</text></g></g></svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="p3bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fdf4ee"/>
+      <stop offset="0.5" stop-color="#f8e7da"/>
+      <stop offset="1" stop-color="#f3e3c8"/>
+    </linearGradient>
+    <radialGradient id="p3glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f3b7a0" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#f3b7a0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="p3gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e2c26c"/>
+      <stop offset="1" stop-color="#b89630"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#p3bg)"/>
+  <circle cx="160" cy="130" r="240" fill="url(#p3glow)"/>
+
+  <!-- Phone mockup -->
+  <g>
+    <rect x="272" y="72" width="256" height="474" rx="40" fill="#1a1a1a"/>
+    <rect x="286" y="86" width="228" height="446" rx="30" fill="#fdfaf4"/>
+    <rect x="368" y="100" width="64" height="10" rx="5" fill="#1a1a1a" opacity="0.85"/>
+    <rect x="306" y="134" width="88" height="12" rx="6" fill="#1a1a1a" opacity="0.7"/>
+    <circle cx="484" cy="140" r="14" fill="#f3e3c8" stroke="#c9a84c" stroke-width="2"/>
+
+    <!-- 2x2 content grid -->
+    <rect x="306" y="170" width="90" height="90" rx="14" fill="url(#p3gold)"/>
+    <rect x="404" y="170" width="90" height="90" rx="14" fill="#f8e7da" stroke="#c9a84c" stroke-opacity="0.4"/>
+    <rect x="306" y="270" width="90" height="90" rx="14" fill="#1a1a1a"/>
+    <rect x="404" y="270" width="90" height="90" rx="14" fill="#f3e3c8" stroke="#c9a84c" stroke-opacity="0.4"/>
+
+    <polygon points="342,198 362,215 342,232" fill="#ffffff" opacity="0.92"/>
+    <circle cx="449" cy="215" r="20" fill="none" stroke="#c9a84c" stroke-width="3"/>
+    <path d="M441 215 L447 221 L458 208" fill="none" stroke="#b89630" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="330" y="300" width="42" height="30" rx="8" fill="none" stroke="#e2c26c" stroke-width="3"/>
+    <path d="M340 330 L334 338 L348 330" fill="none" stroke="#e2c26c" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="424" y="300" width="50" height="10" rx="5" fill="#c9a84c" opacity="0.8"/>
+    <rect x="424" y="320" width="34" height="8" rx="4" fill="#1a1a1a" opacity="0.3"/>
+
+    <!-- bottom nav -->
+    <circle cx="340" cy="486" r="10" fill="#c9a84c"/>
+    <circle cx="400" cy="486" r="8" fill="#1a1a1a" opacity="0.25"/>
+    <circle cx="460" cy="486" r="8" fill="#1a1a1a" opacity="0.25"/>
+  </g>
+
+  <!-- Floating reaction bubbles -->
+  <g>
+    <rect x="120" y="240" width="150" height="58" rx="29" fill="#ffffff" opacity="0.95"/>
+    <rect x="120" y="240" width="150" height="58" rx="29" fill="none" stroke="#c9a84c" stroke-opacity="0.35" stroke-width="2"/>
+    <path d="M160 283 c-16 -10 -22 -22 -14 -30 6 -6 14 -3 14 4 0 -7 8 -10 14 -4 8 8 2 20 -14 30z" fill="#e26d7c"/>
+    <text x="196" y="276" font-family="'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#1a1a1a">2.4k</text>
+  </g>
+  <g>
+    <rect x="536" y="356" width="160" height="62" rx="31" fill="#1a1a1a"/>
+    <circle cx="570" cy="387" r="15" fill="#e2c26c"/>
+    <rect x="596" y="376" width="76" height="9" rx="4.5" fill="#ffffff" opacity="0.8"/>
+    <rect x="596" y="393" width="50" height="8" rx="4" fill="#c9a84c"/>
+  </g>
+  <g fill="#c9a84c">
+    <circle cx="110" cy="430" r="9" opacity="0.65"/>
+    <circle cx="660" cy="150" r="12" opacity="0.55"/>
+    <circle cx="620" cy="110" r="5" opacity="0.5"/>
+  </g>
+</svg>

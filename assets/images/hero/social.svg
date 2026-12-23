@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500"><defs><clipPath id="r"><rect width="400" height="500" rx="18"/></clipPath></defs><g clip-path="url(#r)"><rect width="400" height="500" fill="#f7f4ee"/>
+<circle cx="40" cy="38" r="16" fill="#e2552f"/><rect x="66" y="28" width="110" height="10" rx="5" fill="#121110"/><rect x="66" y="44" width="70" height="8" rx="4" fill="#b9b2a6"/>
+<rect x="0" y="72" width="400" height="330" fill="#f2c94c"/><circle cx="200" cy="237" r="96" fill="#e2552f"/><circle cx="200" cy="237" r="52" fill="#f7f4ee"/>
+<text x="200" y="250" text-anchor="middle" fill="#121110" style="font-family:'Bodoni Moda',Didot,Georgia,serif;font-style:italic;font-size:40px;font-weight:700">new</text>
+<g fill="none" stroke="#121110" stroke-width="3" stroke-linejoin="round"><path d="M38 438c-12-10-20-18-20-28a10 10 0 0 1 20-4 10 10 0 0 1 20 4c0 10-8 18-20 28z" fill="#e2552f" stroke="#e2552f"/><path d="M82 412h30v18h-18l-12 10z"/><path d="M136 414l32-6-12 30-6-12z"/></g>
+<rect x="20" y="462" width="230" height="10" rx="5" fill="#121110"/><rect x="20" y="480" width="150" height="8" rx="4" fill="#b9b2a6"/></g></svg>

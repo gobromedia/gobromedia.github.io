@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Abstract cover: compounding return on ad spend">
+<rect width="1600" height="1000" fill="#121110"/>
+<g fill="none" stroke="#2a2724" stroke-width="2"><line x1="0" y1="100" x2="1600" y2="100"/><line x1="0" y1="200" x2="1600" y2="200"/><line x1="0" y1="300" x2="1600" y2="300"/><line x1="0" y1="400" x2="1600" y2="400"/><line x1="0" y1="500" x2="1600" y2="500"/><line x1="0" y1="600" x2="1600" y2="600"/><line x1="0" y1="700" x2="1600" y2="700"/><line x1="0" y1="800" x2="1600" y2="800"/><line x1="0" y1="900" x2="1600" y2="900"/></g>
+<rect x="260" y="620" width="260" height="380" fill="#4b1616"/>
+<rect x="640" y="400" width="260" height="600" fill="#7a5d2a"/>
+<rect x="1020" y="140" width="260" height="860" fill="#c8a96e"/>
+<path d="M390 600 L770 380 L1150 120" fill="none" stroke="#efe9df" stroke-width="4"/>
+<circle cx="390" cy="600" r="14" fill="#efe9df"/><circle cx="770" cy="380" r="14" fill="#efe9df"/><circle cx="1150" cy="120" r="22" fill="#d2532e"/>
+</svg>

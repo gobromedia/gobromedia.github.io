@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="p2bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#221d15"/>
+      <stop offset="0.55" stop-color="#15130f"/>
+      <stop offset="1" stop-color="#2a2318"/>
+    </linearGradient>
+    <radialGradient id="p2glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c9a84c" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#c9a84c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="p2gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6c875"/>
+      <stop offset="1" stop-color="#b89630"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#p2bg)"/>
+  <circle cx="400" cy="290" r="320" fill="url(#p2glow)"/>
+
+  <!-- Film strip frame -->
+  <g>
+    <rect x="96" y="150" width="608" height="300" rx="26" fill="#0f0d0a" stroke="#c9a84c" stroke-opacity="0.55" stroke-width="2"/>
+    <!-- perforations -->
+    <g fill="#c9a84c" opacity="0.75">
+      <rect x="126" y="170" width="22" height="14" rx="4"/><rect x="126" y="202" width="22" height="14" rx="4"/><rect x="126" y="234" width="22" height="14" rx="4"/><rect x="126" y="266" width="22" height="14" rx="4"/><rect x="126" y="298" width="22" height="14" rx="4"/><rect x="126" y="330" width="22" height="14" rx="4"/><rect x="126" y="362" width="22" height="14" rx="4"/><rect x="126" y="394" width="22" height="14" rx="4"/>
+      <rect x="652" y="170" width="22" height="14" rx="4"/><rect x="652" y="202" width="22" height="14" rx="4"/><rect x="652" y="234" width="22" height="14" rx="4"/><rect x="652" y="266" width="22" height="14" rx="4"/><rect x="652" y="298" width="22" height="14" rx="4"/><rect x="652" y="330" width="22" height="14" rx="4"/><rect x="652" y="362" width="22" height="14" rx="4"/><rect x="652" y="394" width="22" height="14" rx="4"/>
+    </g>
+    <rect x="180" y="174" width="440" height="252" rx="14" fill="#1d1812"/>
+    <!-- horizon / light -->
+    <circle cx="400" cy="286" r="62" fill="none" stroke="url(#p2gold)" stroke-width="3" opacity="0.85"/>
+    <circle cx="400" cy="286" r="86" fill="none" stroke="#c9a84c" stroke-width="1.5" stroke-dasharray="4 10" opacity="0.6"/>
+    <polygon points="384,254 428,286 384,318" fill="url(#p2gold)"/>
+    <!-- wave form -->
+    <path d="M196 392 C 236 352, 276 416, 316 380 S 396 350, 436 384 S 516 420, 556 366 S 596 350, 608 360" fill="none" stroke="#c9a84c" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Timeline bars below -->
+  <g>
+    <rect x="110" y="492" width="240" height="12" rx="6" fill="#c9a84c" opacity="0.85"/>
+    <rect x="358" y="492" width="180" height="12" rx="6" fill="#c9a84c" opacity="0.35"/>
+    <rect x="546" y="492" width="144" height="12" rx="6" fill="#ffffff" opacity="0.14"/>
+    <circle cx="350" cy="498" r="12" fill="#e6c875" stroke="#15130f" stroke-width="3"/>
+  </g>
+  <g fill="#e6c875" opacity="0.7">
+    <circle cx="120" cy="112" r="6"/><circle cx="680" cy="104" r="9"/><circle cx="706" cy="462" r="5"/>
+  </g>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="p5bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f1b14"/>
+      <stop offset="1" stop-color="#13110d"/>
+    </linearGradient>
+    <radialGradient id="p5glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c9a84c" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#c9a84c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="p5gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6c875"/>
+      <stop offset="1" stop-color="#b89630"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#p5bg)"/>
+  <circle cx="400" cy="300" r="330" fill="url(#p5glow)"/>
+
+  <!-- Network lines -->
+  <g stroke="#c9a84c" stroke-opacity="0.55" stroke-width="3" fill="none">
+    <path d="M400 300 L180 170 M400 300 L630 150 M400 300 L660 430 M400 300 L170 450 M400 300 L400 96"/>
+    <path d="M180 170 L630 150 M180 170 L170 450 M630 150 L660 430 M400 96 L630 150 M400 96 L180 170" stroke-opacity="0.25" stroke-dasharray="5 10"/>
+  </g>
+
+  <!-- Outer nodes -->
+  <g>
+    <circle cx="180" cy="170" r="46" fill="#241f17" stroke="url(#p5gold)" stroke-width="3"/>
+    <circle cx="180" cy="170" r="16" fill="url(#p5gold)"/>
+    <circle cx="630" cy="150" r="54" fill="#241f17" stroke="url(#p5gold)" stroke-width="3"/>
+    <circle cx="630" cy="150" r="19" fill="url(#p5gold)"/>
+    <circle cx="660" cy="430" r="46" fill="#241f17" stroke="url(#p5gold)" stroke-width="3"/>
+    <circle cx="660" cy="430" r="16" fill="url(#p5gold)"/>
+    <circle cx="170" cy="450" r="54" fill="#241f17" stroke="url(#p5gold)" stroke-width="3"/>
+    <circle cx="170" cy="450" r="19" fill="url(#p5gold)"/>
+    <circle cx="400" cy="96" r="38" fill="#241f17" stroke="url(#p5gold)" stroke-width="3"/>
+    <circle cx="400" cy="96" r="13" fill="url(#p5gold)"/>
+  </g>
+
+  <!-- Center hub -->
+  <circle cx="400" cy="300" r="82" fill="url(#p5gold)"/>
+  <circle cx="400" cy="300" r="98" fill="none" stroke="#e6c875" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="6 10"/>
+  <!-- Handshake abstract in center -->
+  <g fill="none" stroke="#1a1a1a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M358 296 L386 274 L408 292 L424 280 L444 298"/>
+    <path d="M364 312 L392 334 L414 316"/>
+    <path d="M380 326 L400 344 L430 316"/>
+  </g>
+
+  <g fill="#e6c875">
+    <circle cx="280" cy="250" r="5" opacity="0.8"/>
+    <circle cx="540" cy="266" r="7" opacity="0.7"/>
+    <circle cx="520" cy="470" r="5" opacity="0.6"/>
+    <circle cx="250" cy="360" r="4" opacity="0.6"/>
+  </g>
+</svg>
